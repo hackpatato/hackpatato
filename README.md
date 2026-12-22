@@ -8,11 +8,3 @@
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=hackpatato&limit=5&theme=darcula&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=hackpatato&icon=0&color=2)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
